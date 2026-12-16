@@ -1,78 +1,20 @@
-# Daily picks — 2026-12-14
+# Daily picks — 2026-12-15
 
 Goal: **+20% (or +10%) before a -10% loss**, daily chart, buy near the close, exit after 63 trading days at the latest.
-Model trained on 543,327 past snapshots of 1535 stocks. Probabilities are in %.
+Model trained on 543,330 past snapshots of 1535 stocks. Probabilities are in %.
 
-**Probabilities are calibrated out-of-sample** (model trained before 2023, checked on 2023-today). On those held-out years: all stocks hit +20% before -10% 24% of the time; the model's top 10% 35% (avg +1.3% net per trade; break-even ~33%). +10% before -10%: 50% vs 47% (break-even ~50%).
+**Probabilities are calibrated out-of-sample** (model trained before 2023, checked on 2023-today). On those held-out years: all stocks hit +20% before -10% 24% of the time; the model's top 10% 35% (avg +1.3% net per trade; break-even ~33%). +10% before -10%: 50% vs 50% (break-even ~50%).
 
 Columns: p_b20 / p_b10 = chance (%) of +20% / +10% before -10%. `setups_last_3_days` = setups that fired recently (e.g. ep_gap10 = episodic pivot, falling_wedge, desc_triangle). Not financial advice; paper trade first.
 
 ## Leaders (your style): RS in the top 30%, within 25% of the 52-week high, above the 50-day
 
-| ticker   |   close |   p_b20 |   p_b10 |   stop_-10% |   target_+10% |   target_+20% |   adr_pct |   rs_rank |   dist_52w_high |   base_count | setups_last_3_days                                         | sector                 |
-|:---------|--------:|--------:|--------:|------------:|--------------:|--------------:|----------:|----------:|----------------:|-------------:|:-----------------------------------------------------------|:-----------------------|
-| FTNT     |  168.37 |   35.50 |   49.00 |      151.53 |        185.21 |        202.04 |      5.70 |     95.30 |          -14.60 |         1.00 |                                                            | Information Technology |
-| PD       |   16.74 |   34.50 |   50.40 |       15.07 |         18.41 |         20.09 |      5.20 |     97.30 |           -7.30 |         2.00 |                                                            | nan                    |
-| LSCC     |  153.72 |   34.50 |   48.20 |      138.35 |        169.09 |        184.46 |      7.90 |     98.20 |           -5.80 |         1.00 | flag_30_early, ema_retest, qull_breakout, qull_breakout_60 | Information Technology |
-| PANW     |  430.13 |   33.30 |   48.90 |      387.12 |        473.14 |        516.16 |      5.80 |     99.20 |          -10.60 |         4.00 |                                                            | Information Technology |
-| FFIV     |  394.22 |   33.30 |   48.90 |      354.80 |        433.64 |        473.06 |      5.10 |     75.90 |          -18.40 |         1.00 |                                                            | Information Technology |
-| ATI      |  204.92 |   31.00 |   49.50 |      184.43 |        225.41 |        245.90 |      4.80 |     93.70 |          -15.90 |         1.00 |                                                            | nan                    |
-| AZTA     |   46.16 |   31.00 |   49.80 |       41.54 |         50.78 |         55.39 |      5.10 |     98.70 |          -10.30 |         2.00 |                                                            | Health Care            |
-| LFST     |   14.67 |   31.00 |   49.80 |       13.20 |         16.14 |         17.60 |      5.20 |     99.30 |           -6.30 |         8.00 |                                                            | Health Care            |
-| CVLT     |  163.81 |   31.00 |   49.50 |      147.43 |        180.19 |        196.57 |      5.00 |     90.80 |          -11.00 |         3.00 |                                                            | Information Technology |
-| SPHR     |  144.95 |   31.00 |   50.40 |      130.45 |        159.44 |        173.94 |      4.60 |     83.70 |          -20.20 |         1.00 | donchian_55                                                | Communication Services |
-| BJRI     |   64.45 |   31.00 |   53.00 |       58.00 |         70.89 |         77.34 |      4.40 |     93.20 |          -13.60 |         3.00 |                                                            | Consumer Discretionary |
-| CROX     |  145.92 |   31.00 |   50.40 |      131.33 |        160.51 |        175.10 |      3.60 |     95.90 |          -13.10 |         5.00 |                                                            | Consumer Discretionary |
-| NEO      |   17.38 |   31.00 |   53.00 |       15.64 |         19.12 |         20.86 |      5.00 |     92.70 |          -13.70 |         4.00 |                                                            | Health Care            |
-| PI       |  190.45 |   31.00 |   49.50 |      171.40 |        209.49 |        228.54 |      6.30 |     89.80 |          -11.50 |         1.00 |                                                            | Information Technology |
-| VSTS     |   16.72 |   31.00 |   49.00 |       15.05 |         18.39 |         20.06 |      4.40 |     99.00 |           -1.70 |         9.00 | ema_retest                                                 | Industrials            |
-| ATEN     |   37.30 |   31.00 |   49.00 |       33.57 |         41.03 |         44.76 |      6.20 |     98.60 |           -8.70 |         2.00 |                                                            | Information Technology |
-| QLYS     |  232.44 |   31.00 |   48.20 |      209.20 |        255.68 |        278.93 |      7.20 |     98.80 |           -9.20 |         5.00 |                                                            | Information Technology |
-| GEN      |   31.00 |   31.00 |   50.40 |       27.90 |         34.10 |         37.20 |      3.70 |     77.70 |           -6.30 |         2.00 |                                                            | Information Technology |
-| SN       |  239.26 |   31.00 |   49.50 |      215.33 |        263.19 |        287.11 |      4.30 |     99.60 |          -11.20 |         5.00 |                                                            | Consumer Discretionary |
-| PCTY     |  176.02 |   31.00 |   49.50 |      158.42 |        193.62 |        211.22 |      3.30 |     94.70 |           -8.30 |         4.00 |                                                            | Industrials            |
-| S        |   30.33 |   31.00 |   48.90 |       27.30 |         33.36 |         36.40 |      5.70 |     99.50 |          -11.30 |         5.00 |                                                            | nan                    |
-| OSW      |   31.68 |   31.00 |   50.40 |       28.51 |         34.85 |         38.02 |      2.90 |     97.50 |           -4.60 |         0.00 |                                                            | Consumer Discretionary |
-| DOCU     |   80.70 |   31.00 |   49.80 |       72.63 |         88.77 |         96.84 |      4.60 |     95.40 |          -13.50 |         3.00 |                                                            | Information Technology |
-| CSCO     |  119.01 |   31.00 |   49.50 |      107.11 |        130.91 |        142.81 |      4.00 |     86.50 |           -8.00 |         1.00 |                                                            | Information Technology |
-| CHWY     |   27.56 |   31.00 |   49.10 |       24.80 |         30.32 |         33.07 |      4.80 |     86.00 |          -20.90 |         1.00 | wf_rocket_gap                                              | Consumer Discretionary |
-| GEO      |   33.70 |   30.20 |   49.00 |       30.33 |         37.07 |         40.44 |      4.10 |     96.40 |           -3.70 |         6.00 |                                                            | Industrials            |
-| ANF      |  182.40 |   30.20 |   49.50 |      164.16 |        200.64 |        218.88 |      5.50 |     99.40 |           -5.70 |         4.00 | wf_scan_pullback                                           | nan                    |
-| CHYM     |   33.64 |   30.20 |   49.00 |       30.28 |         37.00 |         40.37 |      4.10 |     95.20 |           -8.90 |         4.00 |                                                            | Financials             |
-| HNI      |   50.08 |   30.20 |   50.40 |       45.07 |         55.09 |         60.10 |      3.40 |     92.40 |           -4.80 |         3.00 | pocket_pivot                                               | Industrials            |
-| TENB     |   52.21 |   30.20 |   48.90 |       46.99 |         57.43 |         62.65 |      7.00 |     99.50 |          -10.60 |         3.00 |                                                            | Information Technology |
+_No leaders today._
 
 ## All stocks (the model's overall favourites; often beaten-down, volatile names)
 
-| ticker   |   close |   p_b20 |   p_b10 |   stop_-10% |   target_+10% |   target_+20% |   adr_pct |   rs_rank |   dist_52w_high |   base_count | setups_last_3_days                                         | sector                 |
-|:---------|--------:|--------:|--------:|------------:|--------------:|--------------:|----------:|----------:|----------------:|-------------:|:-----------------------------------------------------------|:-----------------------|
-| FTNT     |  168.37 |   35.50 |   49.00 |      151.53 |        185.21 |        202.04 |      5.70 |     95.30 |          -14.60 |         1.00 |                                                            | Information Technology |
-| RNG      |   67.80 |   34.50 |   49.00 |       61.02 |         74.58 |         81.36 |      4.90 |     98.90 |          -30.80 |         7.00 |                                                            | Information Technology |
-| CRSR     |   10.75 |   34.50 |   53.00 |        9.68 |         11.83 |         12.90 |      5.20 |     87.10 |          -28.20 |         2.00 |                                                            | Information Technology |
-| MAN      |   44.30 |   34.50 |   49.50 |       39.87 |         48.73 |         53.16 |      3.00 |     87.20 |          -29.60 |         1.00 |                                                            | Industrials            |
-| INTC     |   51.86 |   34.50 |   48.90 |       46.67 |         57.05 |         62.23 |      6.00 |      9.50 |          -63.60 |         0.00 |                                                            | Information Technology |
-| PD       |   16.74 |   34.50 |   50.40 |       15.07 |         18.41 |         20.09 |      5.20 |     97.30 |           -7.30 |         2.00 |                                                            | nan                    |
-| LSCC     |  153.72 |   34.50 |   48.20 |      138.35 |        169.09 |        184.46 |      7.90 |     98.20 |           -5.80 |         1.00 | flag_30_early, ema_retest, qull_breakout, qull_breakout_60 | Information Technology |
-| DVA      |  161.13 |   34.50 |   49.50 |      145.02 |        177.24 |        193.36 |      3.20 |     48.50 |          -34.90 |         0.00 |                                                            | Health Care            |
-| PBF      |   55.15 |   33.30 |   50.40 |       49.64 |         60.67 |         66.18 |      4.40 |     91.90 |          -40.10 |         0.00 |                                                            | Energy                 |
-| FICO     |  623.30 |   33.30 |   50.40 |      560.97 |        685.63 |        747.96 |      4.10 |      2.20 |          -66.50 |         0.00 |                                                            | Information Technology |
-| UCTT     |   34.60 |   33.30 |   48.90 |       31.14 |         38.06 |         41.52 |      7.70 |      6.40 |          -76.00 |         0.00 |                                                            | Information Technology |
-| IESC     |  174.09 |   33.30 |   48.20 |      156.68 |        191.50 |        208.91 |      5.70 |      3.60 |          -57.40 |         0.00 |                                                            | Industrials            |
-| MXL      |   42.60 |   33.30 |   48.20 |       38.34 |         46.86 |         51.12 |      8.70 |     70.70 |          -66.80 |         0.00 |                                                            | Information Technology |
-| VLO      |  331.09 |   33.30 |   49.50 |      297.98 |        364.20 |        397.31 |      3.20 |     94.80 |          -28.00 |        11.00 |                                                            | Energy                 |
-| CBRL     |   66.51 |   33.30 |   49.50 |       59.86 |         73.16 |         79.81 |      4.70 |     99.70 |          -13.90 |         4.00 |                                                            | Consumer Discretionary |
-| SNEX     |   35.68 |   33.30 |   49.00 |       32.11 |         39.25 |         42.82 |      5.80 |      3.40 |          -62.30 |         0.00 |                                                            | Financials             |
-| DOCN     |   75.55 |   33.30 |   49.00 |       68.00 |         83.11 |         90.66 |      7.50 |     22.90 |          -59.70 |         0.00 |                                                            | Information Technology |
-| ARCB     |  120.34 |   33.30 |   53.00 |      108.31 |        132.37 |        144.41 |      4.80 |     63.60 |          -31.80 |         0.00 |                                                            | Industrials            |
-| PANW     |  430.13 |   33.30 |   48.90 |      387.12 |        473.14 |        516.16 |      5.80 |     99.20 |          -10.60 |         4.00 |                                                            | Information Technology |
-| MGM      |   32.88 |   33.30 |   49.80 |       29.59 |         36.17 |         39.46 |      2.80 |     16.90 |          -36.30 |         0.00 |                                                            | Consumer Discretionary |
-| FIVN     |   24.66 |   33.30 |   49.50 |       22.19 |         27.13 |         29.59 |      5.90 |     54.70 |          -38.40 |         0.00 |                                                            | Information Technology |
-| SNDK     |   86.20 |   33.30 |   49.10 |       77.58 |         94.82 |        103.44 |      9.80 |     79.30 |          -70.70 |         0.00 |                                                            | Information Technology |
-| PAYC     |  239.00 |   33.30 |   49.50 |      215.10 |        262.90 |        286.80 |      3.60 |     97.10 |          -13.00 |         1.00 |                                                            | nan                    |
-| FFIV     |  394.22 |   33.30 |   48.90 |      354.80 |        433.64 |        473.06 |      5.10 |     75.90 |          -18.40 |         1.00 |                                                            | Information Technology |
-| ICHR     |   25.72 |   31.00 |   48.20 |       23.15 |         28.29 |         30.86 |      7.80 |      7.90 |          -77.40 |         0.00 |                                                            | Information Technology |
-| ATI      |  204.92 |   31.00 |   49.50 |      184.43 |        225.41 |        245.90 |      4.80 |     93.70 |          -15.90 |         1.00 |                                                            | nan                    |
-| AZTA     |   46.16 |   31.00 |   49.80 |       41.54 |         50.78 |         55.39 |      5.10 |     98.70 |          -10.30 |         2.00 |                                                            | Health Care            |
-| LFST     |   14.67 |   31.00 |   49.80 |       13.20 |         16.14 |         17.60 |      5.20 |     99.30 |           -6.30 |         8.00 |                                                            | Health Care            |
-| KTOS     |   32.59 |   31.00 |   50.40 |       29.33 |         35.85 |         39.11 |      5.20 |      3.30 |          -75.70 |         0.00 |                                                            | Industrials            |
-| VSH      |   22.77 |   31.00 |   48.90 |       20.49 |         25.05 |         27.32 |      6.10 |     21.70 |          -67.00 |         0.00 |                                                            | Information Technology |
+| ticker   |   close |   p_b20 |   p_b10 |   stop_-10% |   target_+10% |   target_+20% |   adr_pct |   rs_rank |   dist_52w_high |   base_count | setups_last_3_days   | sector                 |
+|:---------|--------:|--------:|--------:|------------:|--------------:|--------------:|----------:|----------:|----------------:|-------------:|:---------------------|:-----------------------|
+| WLY      |   45.36 |   35.30 |   50.40 |       40.82 |         49.90 |         54.43 |      4.30 |    100.00 |          -20.50 |         0.00 |                      | Communication Services |
+| ADEA     |   16.13 |   35.30 |   51.00 |       14.52 |         17.74 |         19.36 |      5.60 |     40.00 |          -52.70 |         0.00 |                      | Information Technology |
+| HUBB     |  411.92 |   35.30 |   50.00 |      370.73 |        453.11 |        494.30 |      3.20 |     80.00 |          -26.50 |         0.00 |                      | Industrials            |

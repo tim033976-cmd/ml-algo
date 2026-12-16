@@ -1,8 +1,8 @@
-# Forward test (paper trading record) — updated 2026-12-14
+# Forward test (paper trading record) — updated 2026-12-15
 
 Every day the top 10 of each picks list is logged and scored as real prices arrive: bought at that day's close, +20% (or +10%) target vs -10% stop, 63 trading days max. This is the only fully out-of-sample test there is.
 
-Logged picks: 837; finished (+20/-10): 479; still open: 358.
+Logged picks: 840; finished (+20/-10): 479; still open: 361.
 
 Finished trades, +20% before -10%:
 
@@ -15,9 +15,6 @@ Most recent picks and their status so far:
 
 | date       | ticker   | list    |   close |   p_b20 | b20_result   |   b20_ret |
 |:-----------|:---------|:--------|--------:|--------:|:-------------|----------:|
-| 2026-12-11 | SNDK     | all     |  85.590 |   0.353 | open         |     0.007 |
-| 2026-12-11 | MAN      | all     |  43.930 |   0.344 | open         |     0.008 |
-| 2026-12-11 | SPHR     | all     | 151.810 |   0.344 | open         |    -0.045 |
 | 2026-12-11 | DELL     | all     | 300.800 |   0.344 | open         |    -0.007 |
 | 2026-12-11 | HPE      | all     |  42.140 |   0.344 | open         |    -0.016 |
 | 2026-12-11 | TGTX     | all     |  64.700 |   0.344 | open         |    -0.009 |
@@ -55,3 +52,6 @@ Most recent picks and their status so far:
 | 2026-12-14 | LFST     | leaders |  14.670 |   0.310 | open         |     0.000 |
 | 2026-12-14 | CVLT     | leaders | 163.810 |   0.310 | open         |     0.000 |
 | 2026-12-14 | SPHR     | leaders | 144.950 |   0.310 | open         |     0.000 |
+| 2026-12-15 | WLY      | all     |  45.360 |   0.353 | open         |     0.000 |
+| 2026-12-15 | ADEA     | all     |  16.130 |   0.353 | open         |     0.000 |
+| 2026-12-15 | HUBB     | all     | 411.920 |   0.353 | open         |     0.000 |
