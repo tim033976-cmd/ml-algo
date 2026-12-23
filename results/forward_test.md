@@ -1,8 +1,8 @@
-# Forward test (paper trading record) — updated 2026-12-21
+# Forward test (paper trading record) — updated 2026-12-22
 
 Every day the top 10 of each picks list is logged and scored as real prices arrive: bought at that day's close, +20% (or +10%) target vs -10% stop, 63 trading days max. This is the only fully out-of-sample test there is.
 
-Logged picks: 882; finished (+20/-10): 535; still open: 306.
+Logged picks: 886; finished (+20/-10): 535; still open: 310.
 
 Finished trades, +20% before -10%:
 
@@ -15,10 +15,6 @@ Most recent picks and their status so far:
 
 | date       | ticker   | list    |   close |   p_b20 | b20_result   |   b20_ret |
 |:-----------|:---------|:--------|--------:|--------:|:-------------|----------:|
-| 2026-12-16 | PBF      | all     |  54.740 |   0.361 | open         |     0.102 |
-| 2026-12-16 | IESC     | all     | 177.790 |   0.361 | open         |     0.029 |
-| 2026-12-16 | PARR     | all     |  59.920 |   0.361 | open         |     0.073 |
-| 2026-12-16 | AMR      | all     | 131.520 |   0.361 | open         |     0.082 |
 | 2026-12-16 | HL       | all     |  11.360 |   0.361 | open         |     0.016 |
 | 2026-12-16 | BTU      | all     |  14.760 |   0.361 | open         |     0.108 |
 | 2026-12-16 | ONTO     | all     | 175.660 |   0.361 | open         |     0.047 |
@@ -33,8 +29,8 @@ Most recent picks and their status so far:
 | 2026-12-16 | NEO      | leaders |  17.980 |   0.361 | open         |     0.060 |
 | 2026-12-16 | QLYS     | leaders | 224.290 |   0.361 | open         |     0.043 |
 | 2026-12-16 | FTRE     | leaders |  21.470 |   0.361 | open         |     0.067 |
-| 2026-12-17 | TXCP     | all     |  82.650 |   0.363 | open         |     0.007 |
-| 2026-12-18 | TXCP     | all     |  83.140 |   0.358 | open         |     0.001 |
+| 2026-12-17 | TXCP     | all     |  82.650 |   0.363 | open         |     0.002 |
+| 2026-12-18 | TXCP     | all     |  83.140 |   0.358 | open         |    -0.004 |
 | 2026-12-21 | ROCK     | all     |  24.970 |   0.351 | open         |     0.000 |
 | 2026-12-21 | COIN     | all     |  96.830 |   0.351 | open         |     0.000 |
 | 2026-12-21 | HIMS     | all     |  13.500 |   0.351 | open         |     0.000 |
@@ -55,3 +51,7 @@ Most recent picks and their status so far:
 | 2026-12-21 | SEZL     | leaders | 150.150 |   0.349 | open         |     0.000 |
 | 2026-12-21 | KEYS     | leaders | 329.130 |   0.349 | open         |     0.000 |
 | 2026-12-21 | PSN      | leaders |  56.990 |   0.349 | open         |     0.000 |
+| 2026-12-22 | ADEA     | all     |  17.695 |   0.349 | open         |     0.000 |
+| 2026-12-22 | WLY      | all     |  46.150 |   0.344 | open         |     0.000 |
+| 2026-12-22 | TXCP     | all     |  82.820 |   0.329 | open         |     0.000 |
+| 2026-12-22 | HUBB     | all     | 432.310 |   0.300 | open         |     0.000 |
